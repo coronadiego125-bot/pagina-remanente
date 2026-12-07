@@ -36,7 +36,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 @media (max-width:720px){header{position:static!important}.top{height:auto!important;padding-block:12px 4px!important}.nav{order:3;width:100%;justify-content:space-between;gap:8px!important;font-size:15px!important}}
 @media (max-height:500px) and (orientation:landscape){header{position:static!important}}
 @media (min-width:1600px){.wrap{max-width:min(74vw, 1720px)!important}.blend{font-size:min(5.2vw, 124px, 11.2vh)!important}.name{max-width:max(300px, 160vh)!important}}
-@media (max-width:720px){.band-grid{grid-template-columns:repeat(2, minmax(0, 1fr))!important}.band-name{font-size:14px!important;letter-spacing:.18em!important;padding-left:.18em!important}}
+@media (max-width:720px){.band-grid{grid-template-columns:repeat(2, minmax(0, 1fr))!important}.band-name{font-size:14px!important;letter-spacing:.18em!important;padding-left:.18em!important}.band-role{font-size:11px!important;letter-spacing:.18em!important;padding-left:.18em!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -107,26 +107,54 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 <div class="wrap" style="max-width:1185px; margin:0 auto">
 <p style="margin:0 0 10px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#D6B588">INTEGRANTES</p>
 <h2 style="margin:0 0 40px; font-family:'Source Serif 4', Georgia, serif; font-weight:400; font-size:clamp(40px, 4.6vw, 62px); line-height:1.04">La banda</h2>
-<div class="band-grid" style="display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:clamp(14px, 2vw, 28px)">
+<div class="band-grid" style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(14px, 2vw, 28px)">
 
 <figure style="margin:0">
 <img src="img/integrantes/abraham.jpg" alt="Silueta de Abraham cantando con guitarra acústica" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
-<figcaption class="band-name" style="margin-top:clamp(12px, 1.6vw, 22px); font-weight:700; font-size:clamp(15px, 1.6vw, 22px); letter-spacing:.24em; padding-left:.24em; text-align:center; color:#EDE7DC">ABRAHAM</figcaption>
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">ABRAHAM</span>
+
+</figcaption>
 </figure>
 
 <figure style="margin:0">
 <img src="img/integrantes/jared.jpg" alt="Silueta de Jared tocando guitarra eléctrica" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
-<figcaption class="band-name" style="margin-top:clamp(12px, 1.6vw, 22px); font-weight:700; font-size:clamp(15px, 1.6vw, 22px); letter-spacing:.24em; padding-left:.24em; text-align:center; color:#EDE7DC">JARED</figcaption>
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">JARED</span>
+
+</figcaption>
 </figure>
 
 <figure style="margin:0">
 <img src="img/integrantes/gemali.jpg" alt="Silueta de Gemali cantando con micrófono de mano" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
-<figcaption class="band-name" style="margin-top:clamp(12px, 1.6vw, 22px); font-weight:700; font-size:clamp(15px, 1.6vw, 22px); letter-spacing:.24em; padding-left:.24em; text-align:center; color:#EDE7DC">GEMALI</figcaption>
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">GEMALI</span>
+
+</figcaption>
 </figure>
 
 <figure style="margin:0">
 <img src="img/integrantes/gadiel.jpg" alt="Silueta de Gadiel tocando el bajo y cantando" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
-<figcaption class="band-name" style="margin-top:clamp(12px, 1.6vw, 22px); font-weight:700; font-size:clamp(15px, 1.6vw, 22px); letter-spacing:.24em; padding-left:.24em; text-align:center; color:#EDE7DC">GADIEL</figcaption>
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">GADIEL</span>
+
+</figcaption>
+</figure>
+
+<figure style="margin:0">
+<img src="img/integrantes/caleb.jpg" alt="Silueta de Caleb tocando el piano" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">CALEB</span>
+<span class="band-role" style="display:block; margin-top:6px; font-weight:700; font-size:clamp(11px, 1vw, 14px); letter-spacing:.24em; padding-left:.24em; color:#D6B588">PIANISTA</span>
+</figcaption>
+</figure>
+
+<figure style="margin:0">
+<img src="img/integrantes/diego.jpg" alt="Silueta de Diego, manager de la banda, revisando una tabla de notas" loading="lazy" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#D9C6A8">
+<figcaption style="margin-top:clamp(12px, 1.6vw, 22px); text-align:center">
+<span class="band-name" style="display:block; font-weight:700; font-size:clamp(15px, 1.6vw, 22px); line-height:1.3; letter-spacing:.24em; padding-left:.24em; color:#EDE7DC">DIEGO</span>
+<span class="band-role" style="display:block; margin-top:6px; font-weight:700; font-size:clamp(11px, 1vw, 14px); letter-spacing:.24em; padding-left:.24em; color:#D6B588">MANAGER</span>
+</figcaption>
 </figure>
 
 </div>
