@@ -25,13 +25,17 @@
 body{margin:0;background:#121110}
 html{scroll-behavior:smooth}
 a{color:inherit;text-decoration:none}
-.nav a{color:#CFC9BE}.nav a:hover{color:#FFFFFF}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%}
+.nav a{color:#CFC9BE;display:inline-flex;align-items:center;min-height:44px}.nav a:hover{color:#FFFFFF}
 .sand:hover{background:#E2C59C}
 .line:hover{background:rgba(237,231,220,.08)}
 .lined:hover{background:rgba(26,23,20,.06)}
 input,textarea{font:inherit}
 input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
-@media (max-width:720px){.top{height:auto!important;padding-block:14px!important}.nav{order:3;width:100%;justify-content:space-between;gap:8px!important;font-size:15px!important}}
+@media (max-width:720px){header{position:static!important}.top{height:auto!important;padding-block:12px 4px!important}.nav{order:3;width:100%;justify-content:space-between;gap:8px!important;font-size:15px!important}}
+@media (max-height:500px) and (orientation:landscape){header{position:static!important}}
+@media (min-width:1600px){.wrap{max-width:min(74vw, 1720px)!important}.blend{font-size:min(5.2vw, 124px, 11.2vh)!important}.name{max-width:max(300px, 160vh)!important}}
 @media (max-width:720px){.band-grid{grid-template-columns:repeat(2, minmax(0, 1fr))!important}.band-name{font-size:14px!important;letter-spacing:.18em!important;padding-left:.18em!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -41,7 +45,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- ENCABEZADO -->
 <header style="position:sticky; top:0; z-index:10; background:#111110; border-bottom:1px solid rgba(214,181,136,.16)">
-<div class="top" style="max-width:1185px; height:84px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px">
+<div class="top wrap" style="max-width:1185px; height:84px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px">
 <a href="#inicio" aria-label="Remanente Blend, inicio" style="font-weight:800; font-size:26px; letter-spacing:.02em; color:#D6B588; white-space:nowrap">R<svg viewBox="0 0 44 74" aria-hidden="true" style="display:inline-block; width:.44em; height:.74em; margin:0 .1em; vertical-align:baseline; fill:currentColor"><rect x="17" y="0" width="10" height="74"/><rect x="0" y="15" width="44" height="10"/></svg>B</a>
 <nav class="nav" style="display:flex; gap:40px; font-size:16px">
 <a href="#nosotros">Nosotros</a><a href="#integrantes">Integrantes</a><a href="#eventos">Eventos</a>
@@ -52,11 +56,11 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- PORTADA -->
 <section id="inicio" style="background:radial-gradient(ellipse 75% 90% at 50% -12%, rgba(138,104,64,.6), rgba(138,104,64,0) 70%), #121110; padding:clamp(44px, 5.5vw, 76px) 24px clamp(40px, 4vw, 54px)">
-<div style="max-width:1185px; margin:0 auto">
+<div class="wrap" style="max-width:1185px; margin:0 auto">
 <p style="margin:0 0 clamp(20px, 2.4vw, 30px); display:flex; align-items:center; gap:14px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#D6B588"><span style="width:3px; height:18px; background:#D6B588"></span>BANDA CRISTIANA</p>
-<h1 style="margin:0; font-size:0; line-height:0">
+<h1 class="name" style="margin:0 auto; max-width:max(300px, 160vh); font-size:0; line-height:0">
 <img src="img/remanente.png" alt="Remanente" style="width:100%; height:auto; display:block">
-<span style="display:block; margin-top:clamp(14px, 2.2vw, 28px); font-family:Inter, system-ui, sans-serif; font-weight:800; color:#D9B98F; font-size:max(26px, min(7vw, 84px)); line-height:1; letter-spacing:.55em; padding-left:.55em; text-align:center">BLEND</span>
+<span class="blend" style="display:block; margin-top:clamp(14px, 2.2vw, 28px); font-family:Inter, system-ui, sans-serif; font-weight:800; color:#D9B98F; font-size:max(24px, min(7vw, 84px, 11.2vh)); line-height:1; letter-spacing:.55em; padding-left:.55em; text-align:center">BLEND</span>
 </h1>
 <div style="margin-top:clamp(28px, 3.4vw, 42px); padding-top:26px; border-top:1px solid rgba(214,181,136,.35); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px 32px">
 <p style="flex:1 1 280px; min-width:0; max-width:420px; margin:0; color:#CFC9BE; font-size:18px; line-height:1.65">Jóvenes con estilos distintos y un mismo propósito: alabar a Jesús.</p>
@@ -70,7 +74,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- NOSOTROS -->
 <section id="nosotros" style="background:#EEE7DB; color:#1A1714; padding:clamp(48px, 4vw, 56px) 24px clamp(64px, 8vw, 104px)">
-<div style="max-width:1185px; margin:0 auto">
+<div class="wrap" style="max-width:1185px; margin:0 auto">
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:28px 48px">
 <div style="flex:1 1 560px; min-width:0">
 <p style="margin:0 0 10px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#6B5338">NOSOTROS</p>
@@ -100,7 +104,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- INTEGRANTES -->
 <section id="integrantes" style="padding:clamp(64px, 8vw, 104px) 24px">
-<div style="max-width:1185px; margin:0 auto">
+<div class="wrap" style="max-width:1185px; margin:0 auto">
 <p style="margin:0 0 10px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#D6B588">INTEGRANTES</p>
 <h2 style="margin:0 0 40px; font-family:'Source Serif 4', Georgia, serif; font-weight:400; font-size:clamp(40px, 4.6vw, 62px); line-height:1.04">La banda</h2>
 <div class="band-grid" style="display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:clamp(14px, 2vw, 28px)">
@@ -139,7 +143,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- EVENTOS -->
 <section id="eventos" style="background:#EEE7DB; color:#1A1714; padding:clamp(64px, 8vw, 104px) 24px">
-<div style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px 64px">
+<div class="wrap" style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px 64px">
 <div style="flex:1 1 420px; min-width:0">
 <p style="margin:0 0 10px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#6B5338">EVENTOS</p>
 <h2 style="margin:0; font-family:'Source Serif 4', Georgia, serif; font-weight:400; font-size:clamp(40px, 4.6vw, 62px); line-height:1.04">Próximas fechas,<br>muy pronto.</h2>
@@ -151,7 +155,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- CONTACTO -->
 <section id="contacto" style="padding:clamp(64px, 8vw, 104px) 24px">
-<div style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; gap:48px 64px">
+<div class="wrap" style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; gap:48px 64px">
 <div style="flex:1 1 300px; min-width:0">
 <p style="margin:0 0 10px; font-size:13px; font-weight:700; letter-spacing:.32em; color:#D6B588">CONTACTO</p>
 <h2 style="margin:0 0 18px; font-family:'Source Serif 4', Georgia, serif; font-weight:400; font-size:clamp(40px, 4.6vw, 62px); line-height:1.04">Invítanos a tu iglesia o evento</h2>
@@ -173,7 +177,7 @@ input:focus,textarea:focus{outline:2px solid #D6B588;outline-offset:1px}
 
 <!-- PIE -->
 <footer style="padding:56px 24px 40px; background:#0E0D0C; border-top:1px solid rgba(214,181,136,.16)">
-<div style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px">
+<div class="wrap" style="max-width:1185px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px">
 <div style="width:min(300px, 100%)">
 <img src="img/remanente.png" alt="Remanente" style="width:100%; height:auto; display:block">
 <p style="margin:10px 0 0; font-weight:800; font-size:20px; line-height:1; letter-spacing:.55em; padding-left:.55em; text-align:center; color:#D9B98F">BLEND</p>
