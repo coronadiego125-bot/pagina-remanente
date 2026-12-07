@@ -3,13 +3,9 @@
 Sitio estático: HTML, imágenes y fuentes incluidas. No necesita instalar nada ni comando de build.
 
 ## Publicar en Vercel
-**Sin código:** vercel.com → Add New → Project → sube esta carpeta (o súbela a GitHub e impórtala).
-Framework Preset: **Other**. Deja vacíos Build Command y Output Directory. Deploy.
-
-**Con terminal:**
-    npm i -g vercel
-    cd remanente-blend
-    vercel --prod
+1. vercel.com → Add New → Project → Import Git Repository → elige **pagina-remanente**.
+2. Framework Preset: **Other**. Deja vacíos Build Command y Output Directory.
+3. Deploy. Cada cambio que se suba a `main` se publica solo.
 
 ## Contenido
 - index.html: la página completa.
